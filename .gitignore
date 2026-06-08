@@ -1,0 +1,27 @@
+# 不上傳輸入／輸出資料（內部會議紀錄）
+source/
+result/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# 開發過程暫存
+_*.png
+_*.txt
+_*.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
